@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T22:26:43.650Z",
+  "generated_at": "2026-12-12T03:48:15.561Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1066,6 +1066,19 @@
       "last_pushed_at": "2026-11-26T22:26:43.030Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:542": {
+      "kind": "problem",
+      "id": "542",
+      "title": "Build a Multi-Armed Bandit Testbed",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/542",
+      "path": "problems/0542-build-a-multi-armed-bandit-testbed",
+      "first_solved_at": "2026-12-12T03:48:14.650Z",
+      "last_pushed_at": "2026-12-12T03:48:14.650Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
