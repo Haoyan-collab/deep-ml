@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:08:30.753Z",
+  "generated_at": "2026-12-14T06:45:25.840Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1105,6 +1105,19 @@
       "last_pushed_at": "2026-12-14T06:08:28.901Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1468": {
+      "kind": "problem",
+      "id": "1468",
+      "title": "Thompson Sampling for Bernoulli Bandits",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/1468",
+      "path": "problems/1468-thompson-sampling-for-bernoulli-bandits",
+      "first_solved_at": "2026-12-14T06:45:23.585Z",
+      "last_pushed_at": "2026-12-14T06:45:23.585Z",
+      "language": "python",
+      "lines": 79
     }
   }
 }
