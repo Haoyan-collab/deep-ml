@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:57:41.405Z",
+  "generated_at": "2026-12-14T06:08:30.753Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1092,6 +1092,19 @@
       "last_pushed_at": "2026-12-14T05:57:39.471Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:162": {
+      "kind": "problem",
+      "id": "162",
+      "title": "Upper Confidence Bound (UCB) Action Selection",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/162",
+      "path": "problems/0162-upper-confidence-bound-ucb-action-selection",
+      "first_solved_at": "2026-12-14T06:08:28.901Z",
+      "last_pushed_at": "2026-12-14T06:08:28.901Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
