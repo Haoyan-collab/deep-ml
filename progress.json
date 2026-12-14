@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:48:38.004Z",
+  "generated_at": "2026-12-14T05:57:41.405Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1079,6 +1079,19 @@
       "last_pushed_at": "2026-12-12T03:48:36.935Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:158": {
+      "kind": "problem",
+      "id": "158",
+      "title": "Epsilon-Greedy Action Selection for n-Armed Bandit",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/158",
+      "path": "problems/0158-epsilon-greedy-action-selection-for-n-armed-bandit",
+      "first_solved_at": "2026-12-14T05:57:39.471Z",
+      "last_pushed_at": "2026-12-14T05:57:39.471Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
