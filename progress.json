@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:45:25.840Z",
+  "generated_at": "2026-12-15T12:37:37.075Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1118,6 +1118,19 @@
       "last_pushed_at": "2026-12-14T06:45:23.585Z",
       "language": "python",
       "lines": 79
+    },
+    "problem:470": {
+      "kind": "problem",
+      "id": "470",
+      "title": "First-Visit Monte Carlo Control with Exploring Starts",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/470",
+      "path": "problems/0470-first-visit-monte-carlo-control-with-exploring-starts",
+      "first_solved_at": "2026-12-15T12:37:36.217Z",
+      "last_pushed_at": "2026-12-15T12:37:36.217Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }
